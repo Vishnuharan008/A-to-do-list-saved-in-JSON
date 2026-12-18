@@ -1,0 +1,30 @@
+EDBYTES MILESTONE 4 - SAMPLE SESSION
+
+$ python todo.py add "Complete EdBytes Milestone 4"
+Added task: "Complete EdBytes Milestone 4"
+
+$ python todo.py list
+Your tasks:
+[ ] 1. Complete EdBytes Milestone 4
+
+$ python todo.py done 1
+Completed task 1: Complete EdBytes Milestone 4
+
+$ python todo.py list
+Your tasks:
+[x] 1. Complete EdBytes Milestone 4
+
+$ python todo.py add "   "
+Error: task title cannot be blank.
+
+$ python todo.py done abc
+Error: task number must be a number.
+
+MISSING-FILE CHECK
+Rename tasks.json to tasks_backup.json, then run:
+
+$ python todo.py list
+No tasks yet.
+
+The script starts normally when tasks.json is missing. Restore the backup
+after the test. This is a sample transcript; run commands locally for live proof.
